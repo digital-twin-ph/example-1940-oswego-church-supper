@@ -1,6 +1,6 @@
 # The Oswego church supper, 1940
 
-A worked-example repository for [Fieldwork](https://github.com/digital-twin-ph/fieldwork). It carries
+A worked-example repository for [Fieldwork](https://github.com/fieldwork-app/fieldwork). It carries
 the line list from a classic outbreak investigation, with its provenance and its limits.
 
 On 18 April 1940 a church supper was held in **Lycoming**, a small village in Oswego County, New York,
