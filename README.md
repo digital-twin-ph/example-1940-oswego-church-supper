@@ -86,7 +86,10 @@ Each is its own short workflow, reading the line list with every column.
 - *Who fell ill?* Ill or not, by age band (0 to 9, 10 to 19, 20 to 39, 40 to 59, 60 and over) and by sex, each with
   its share within the band or sex.
 - *Was it the vanilla ice cream?* Its own two-by-two: 43 of 54 who ate it fell ill, against 3 of 21 who did not, a
-  risk ratio of 5.57 (95% interval 1.94 to 16.03); and the three ill who did not eat it, listed.
+  risk ratio of 5.57 (95% interval 1.94 to 16.03); and the three ill who did not eat it, listed. The same two-by-two
+  within sex: among women 27 of 31 who ate it fell ill, against 3 of 13 who did not; among men 16 of 23, against 0 of 8,
+  so the men's table has no ratio of its own. Across the two, the Mantel-Haenszel risk ratio is 5.73 (95% interval 1.99
+  to 16.51), and Breslow-Day's test of alike odds ratios gives p = 0.36.
 
 The year and the date of the supper are the source's, not the rows'; the times are local, as recalled.
 
